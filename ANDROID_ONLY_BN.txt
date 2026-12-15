@@ -1,0 +1,14 @@
+শুধু Android ফোন দিয়ে APK বানানোর পদ্ধতি
+
+এই ZIP-এর ভেতরে GitHub Actions-এর build workflow যোগ করা আছে। এটি ফোনে নিজে APK compile করে না; GitHub-এর cloud runner APK বানাবে।
+
+১) ZIP Extract করার জন্য ফোনে একটি file manager/archive app ব্যবহার করুন।
+২) GitHub account-এ sign in করে নতুন Public বা Private repository তৈরি করুন (যেমন JhornaGame)।
+৩) Extract করা প্রজেক্টের সব ফাইল ও ফোল্ডার repository-তে upload করুন। খেয়াল রাখবেন .github/workflows/build-apk.yml-ও upload হতে হবে।
+৪) Repository-র Actions tab খুলুন। “Build Jhorna game APK” workflow বেছে “Run workflow” চাপুন।
+৫) Build সফল হলে workflow run-এর নিচে Artifacts থেকে “Jhorna-game-APK” ডাউনলোড করুন। ZIP extract করে app-debug.apk পাবেন।
+৬) APK ইনস্টল করার আগে Android-এর অনুমতি চাইতে পারে; শুধু নিজের তৈরি ও বিশ্বাসযোগ্য APK ইনস্টল করবেন।
+
+সমস্যা হলে Actions-এর build log-এর error অংশ কপি করে সাহায্য চাইতে পারেন।
+
+নোট: এটি debug APK। এটি এখনো অনলাইন multiplayer নয়; একই ফোনে পালাক্রমে খেলার পরীক্ষামূলক সংস্করণ।
